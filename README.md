@@ -35,7 +35,9 @@ Adding a vehicle used to mean opening three nested RPFs, exporting `yft` / `ytd`
 
 ## Activity
 
-<img src="https://raw.githubusercontent.com/AlexWangOlu/AlexWangOlu/main/profile-3d-contrib/profile-night-rainbow.svg?v=2" width="100%" alt="3D contribution graph">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AlexWangOlu/AlexWangOlu/main/profile-3d-contrib/profile-oulu.svg?v=1" width="78%" alt="3D contribution graph">
+</p>
 
 <br>
 
