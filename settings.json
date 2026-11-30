@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-oulu.svg",
+  "backgroundColor": "#0A0A0C",
+  "foregroundColor": "#E6E8EB",
+  "strongColor": "#FFFFFF",
+  "weakColor": "#2A2E34",
+  "radarColor": "#39D353",
+  "growingAnimation": true,
+  "contribColors": [
+    "#16191C",
+    "#1F4A2C",
+    "#2A7A44",
+    "#31A85B",
+    "#39D353"
+  ]
+}
