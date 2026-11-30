@@ -1,37 +1,44 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img src="./assets/banner-dark.svg" alt="Alex Wang — Vibe Coding Engineer" width="100%">
+</picture>
+
+<br>
+
+## Now building
+
+**`oulu_phone`** — a phone system for WHIP.
+**`oulu_policejob`** — a police job system for WHIP.
+
+WHIP is an open-source framework for FiveM: accounts, items, banking, garages, housing, an in-game admin panel. Both projects run on it and are in active development.
+
+<br>
+
+## Approach
+
+I don't write the code. I write the specification, direct the model, and verify what comes back — logs, edge cases, concurrency, rollback.
+
+The code is generated. The judgement is mine.
+
+<br>
+
+## Work
+
+**Forge** — turns GTA V vehicle packs into ready-to-stream FiveM resources.
+
+Adding a vehicle used to mean opening three nested RPFs, exporting `yft` / `ytd` by hand, and writing `fxmanifest.lua` from memory. Forge takes the pack and returns a directory you can `ensure`. It reads the generation of each `dlc.rpf` and always takes Legacy over Enhanced, because a Gen9 texture fails in game with `Invalid fixup`.
+
+`v1.1.0` · Windows x64 · MIT · [source](https://github.com/AlexWangOlu/forge)
+
+<br>
+
+## Activity
+
+<img src="https://raw.githubusercontent.com/AlexWangOlu/AlexWangOlu/main/profile-3d-contrib/profile-night-rainbow.svg?v=2" width="100%" alt="3D contribution graph">
+
+<br>
+
 <div align="center">
-
-# Alex
-
-FiveM systems engineer. Lua and TypeScript — server-side systems, in-game interfaces.
-
-<sub>Qbox &nbsp;·&nbsp; ox_inventory &nbsp;·&nbsp; ox_lib</sub>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=lua,ts,js,nodejs,react,mysql,redis,linux,git,docker&theme=dark" alt="Lua, TypeScript, JavaScript, Node.js, React, MySQL, Redis, Linux, Git, Docker" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AlexWangOlu/AlexWangOlu/main/profile-3d-contrib/profile-night-rainbow.svg?v=2" width="100%" alt="3D contribution graph" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AlexWangOlu/AlexWangOlu/output/github-contribution-grid-snake-dark.svg?v=2" width="100%" alt="Contribution snake" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=AlexWangOlu&style=flat-square&color=30363D&label=PROFILE+VIEWS" alt="Profile views" />
-
+<sub>Lua · TypeScript · JavaScript · Python · SQL &nbsp;&nbsp;|&nbsp;&nbsp; FiveM · WHIP · Linux &nbsp;&nbsp;|&nbsp;&nbsp; ox_lib · oxmysql · txAdmin</sub>
 </div>
